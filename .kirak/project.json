@@ -5,6 +5,11 @@
       "name": "Production",
       "type": "dedicated",
       "key": "5bda59"
+    },
+    "01a2bb98-3bc1-73ac-8b61-6b4f07911ff6": {
+      "name": "Staging",
+      "type": "elastic",
+      "key": "eiejet"
     }
   }
 }
