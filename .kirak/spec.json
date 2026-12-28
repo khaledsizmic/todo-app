@@ -1,0 +1,54 @@
+{
+  "progress": {
+    "completeness_score": 25,
+    "phase_indicator": 1,
+    "last_updated": "2026-12-14T11:52:36.363629+00:00",
+    "domains": {
+      "identity_and_access": {
+        "status": "MISSING",
+        "items": []
+      },
+      "user_data_and_lifecycle": {
+        "status": "MISSING",
+        "items": []
+      },
+      "billing_and_commerce": {
+        "status": "MISSING",
+        "items": []
+      },
+      "storage_and_media": {
+        "status": "MISSING",
+        "items": []
+      },
+      "communications": {
+        "status": "CONFIRMED",
+        "items": [
+          "notifications module enabled"
+        ]
+      },
+      "async_and_background": {
+        "status": "MISSING",
+        "items": []
+      },
+      "ai_and_intelligence": {
+        "status": "MISSING",
+        "items": []
+      },
+      "operational_and_nfrs": {
+        "status": "CONFIRMED",
+        "items": [
+          "Phase: mvp",
+          "Rate limiting: off",
+          "Scheduler backend: database"
+        ]
+      }
+    },
+    "scope_wall": {
+      "items": []
+    },
+    "models_generated": [],
+    "hooks_generated": [],
+    "questions_asked": 0,
+    "exploring_domain": null
+  }
+}

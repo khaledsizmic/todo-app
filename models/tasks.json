@@ -1,0 +1,100 @@
+{
+  "table": "tasks",
+  "soft_delete": false,
+  "schema": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "max_length": 200
+    },
+    "done": {
+      "type": "boolean",
+      "default": false
+    },
+    "owner": {
+      "type": "uuid",
+      "foreign_key": true,
+      "relationship": {
+        "model": "users",
+        "foreign_key": "id"
+      }
+    }
+  },
+  "access": {
+    "fetch": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "search": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "create": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "update": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "destroy": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "count": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "exists": [
+      {
+        "role": "user",
+        "condition": "owner = {user_id}"
+      },
+      {
+        "role": "system"
+      }
+    ],
+    "fields": {
+      "owner": {
+        "write": []
+      }
+    }
+  },
+  "indexes": [
+    {
+      "columns": [
+        "owner"
+      ]
+    }
+  ]
+}

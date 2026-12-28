@@ -1,0 +1,78 @@
+{
+  "app": {
+    "name": "TODO app",
+    "description": "Lets each person keep a private list of to-do items they can add, tick off and delete."
+  },
+  "modules": [
+    "notifications"
+  ],
+  "services": {
+    "email": "sendgrid"
+  },
+  "models": {
+    "tasks": {
+      "fields": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "max_length": 200
+        },
+        "done": {
+          "type": "boolean",
+          "default": false
+        },
+        "owner": {
+          "type": "ref",
+          "model": "users",
+          "writer": "system",
+          "immutable": true
+        }
+      },
+      "description": "A to-do item a user keeps for themselves.",
+      "owner": "owner",
+      "access": {
+        "fetch": [
+          {
+            "role": "user",
+            "scope": "own"
+          }
+        ],
+        "search": [
+          {
+            "role": "user",
+            "scope": "own"
+          }
+        ],
+        "create": [
+          {
+            "role": "user",
+            "scope": "own"
+          }
+        ],
+        "update": [
+          {
+            "role": "user",
+            "scope": "own"
+          }
+        ],
+        "delete": [
+          {
+            "role": "user",
+            "scope": "own"
+          }
+        ]
+      }
+    }
+  },
+  "decisions": [
+    {
+      "id": "tasks_scope",
+      "question": "What does the app store and who sees it?",
+      "answer": "Each user has a private list of tasks: a title and a done flag. Users see, change and delete only their own tasks.",
+      "refs": [
+        "model:tasks"
+      ],
+      "source": "assumed"
+    }
+  ]
+}

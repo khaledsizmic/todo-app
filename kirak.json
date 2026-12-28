@@ -1,0 +1,69 @@
+{
+  "title": "TODO app",
+  "version": "1.0.0",
+  "log_level": "INFO",
+  "log_max_size_mb": 20,
+  "log_backup_count": 3,
+  "hook_timeout_seconds": 15,
+  "strict_access": false,
+  "project_name": "TODO app",
+  "base_url": "http://localhost:8000",
+  "modules": [
+    "notifications",
+    "integrations",
+    "ai"
+  ],
+  "database": {
+    "type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "name": "my_app",
+    "user": "root",
+    "pool_min": 2,
+    "pool_max": 10
+  },
+  "cors": {
+    "enabled": true,
+    "allow_credentials": true,
+    "allow_methods": [
+      "*"
+    ],
+    "allow_headers": [
+      "*"
+    ],
+    "origins": [
+      "http://localhost:3000",
+      "http://localhost:5173"
+    ]
+  },
+  "auth": {
+    "jwt_algorithm": "HS256",
+    "access_token_expire_hours": 1,
+    "refresh_token_expire_days": 14
+  },
+  "rate_limit": {
+    "enabled": false,
+    "default_max_requests": 100,
+    "default_window_seconds": 60
+  },
+  "monitoring": {
+    "db_path": "var/kirak/metrics.db",
+    "retention_days": 7,
+    "slow_request_threshold_ms": 500
+  },
+  "cache": {
+    "enabled": true,
+    "default_ttl_seconds": 60
+  },
+  "notifications": {
+    "attachment_base_path": "assets/notifications/emails/attachments",
+    "email": {
+      "default_provider": "sendgrid",
+      "providers": {
+        "sendgrid": {
+          "type": "sendgrid"
+        }
+      }
+    }
+  }
+}

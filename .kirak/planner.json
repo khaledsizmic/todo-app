@@ -1,0 +1,17 @@
+{
+ "brief": "create TODO app",
+ "transcript": [
+  {
+   "role": "user",
+   "content": "create TODO app"
+  },
+  {
+   "role": "builder",
+   "content": "CONFIRM: A private to-do app where each signed-in user keeps their own list.\n\n- **Data**: one tasks model with a title (required, up to 200 characters), a done flag (default not done), and an owner set by the server.\n- **Who can do what**: a signed-in user can create, list, search, change, tick off and delete only their own tasks. Guests see nothing.\n- **Sign-in**: by email, with SendGrid sending the verification link through the notifications module.\n- **Not built**: due dates, sharing between users, reminders and any other features the brief does not name.",
+   "questions": 0
+  }
+ ],
+ "state": "built",
+ "data_first": false,
+ "attention": []
+}

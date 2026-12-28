@@ -1,0 +1,33 @@
+{
+ "functions": {},
+ "rounds": [
+  {
+   "mode": "fast",
+   "passed": 3,
+   "failed": 0,
+   "failing": {}
+  }
+ ],
+ "failing": {},
+ "examples": {
+  "fast": {
+   "passed": 0,
+   "failed": {},
+   "skipped": []
+  }
+ },
+ "summary": [
+  "The plan has 1 model, 0 functions, 0 endpoints and 0 use cases.",
+  "Wrote 0 function files.",
+  "Checks ran on SQLite.",
+  "All 3 checks pass."
+ ],
+ "examples_section": {},
+ "changes": {},
+ "startup": "ok",
+ "edited": [],
+ "proposed": {},
+ "amendments": [],
+ "cost_usd": 0.0,
+ "seconds": 7.4
+}

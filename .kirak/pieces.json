@@ -1,0 +1,9 @@
+{
+ "custom": [],
+ "hooks": [
+  "plan_counter",
+  "tasks_immutable"
+ ],
+ "mcp": [],
+ "agents": []
+}
