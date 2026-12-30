@@ -1,11 +1,6 @@
 {
   "project_id": "01a27465-6d92-779a-a625-685046078f8f",
   "instances": {
-    "01a2bb7e-d27a-7221-9ba6-8dd296cbf2c2": {
-      "name": "Production",
-      "type": "dedicated",
-      "key": "5bda59"
-    },
     "01a2bb98-3bc1-73ac-8b61-6b4f07911ff6": {
       "name": "Staging",
       "type": "elastic",
